@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-06-01T22:30:45.972131",
+  "summary": {
+    "total_requests": 5,
+    "total_cost": 0.019191,
+    "total_tokens": 1585,
+    "average_cost_per_request": 0.0038382,
+    "cost_breakdown": {
+      "input": 0.001146,
+      "output": 0.018045,
+      "cache_write": 0,
+      "cache_read": 0
+    }
+  },
+  "requests": [
+    {
+      "timestamp": "2026-06-01T22:30:35.248796",
+      "model": "claude-haiku-4-5-20251001",
+      "type": "User query: Product information",
+      "tokens": {
+        "input": 16,
+        "output": 252,
+        "cache_write": 0,
+        "cache_read": 0
+      },
+      "costs": {
+        "input": 4.8e-05,
+        "output": 0.00378,
+        "cache_write": 0,
+        "cache_read": 0,
+        "total": 0.003828
+      }
+    },
+    {
+      "timestamp": "2026-06-01T22:30:38.435653",
+      "model": "claude-haiku-4-5-20251001",
+      "type": "User query: Technical support",
+      "tokens": {
+        "input": 14,
+        "output": 352,
+        "cache_write": 0,
+        "cache_read": 0
+      },
+      "costs": {
+        "input": 4.2e-05,
+        "output": 0.00528,
+        "cache_write": 0,
+        "cache_read": 0,
+        "total": 0.005322
+      }
+    },
+    {
+      "timestamp": "2026-06-01T22:30:39.943461",
+      "model": "claude-haiku-4-5-20251001",
+      "type": "User query: Pricing",
+      "tokens": {
+        "input": 14,
+        "output": 86,
+        "cache_write": 0,
+        "cache_read": 0
+      },
+      "costs": {
+        "input": 4.2e-05,
+        "output": 0.0012900000000000001,
+        "cache_write": 0,
+        "cache_read": 0,
+        "total": 0.001332
+      }
+    },
+    {
+      "timestamp": "2026-06-01T22:30:43.138637",
+      "model": "claude-haiku-4-5-20251001",
+      "type": "Document analysis",
+      "tokens": {
+        "input": 212,
+        "output": 225,
+        "cache_write": 0,
+        "cache_read": 0
+      },
+      "costs": {
+        "input": 0.0006360000000000001,
+        "output": 0.003375,
+        "cache_write": 0,
+        "cache_read": 0,
+        "total": 0.004011
+      }
+    },
+    {
+      "timestamp": "2026-06-01T22:30:45.972072",
+      "model": "claude-haiku-4-5-20251001",
+      "type": "Code review",
+      "tokens": {
+        "input": 126,
+        "output": 288,
+        "cache_write": 0,
+        "cache_read": 0
+      },
+      "costs": {
+        "input": 0.00037799999999999997,
+        "output": 0.00432,
+        "cache_write": 0,
+        "cache_read": 0,
+        "total": 0.004698
+      }
+    }
+  ]
+}

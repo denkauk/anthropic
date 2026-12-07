@@ -1,0 +1,146 @@
+{
+  "domain": "1.1 - Agentic Loops & Core API",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": 1,
+      "question": "You are implementing an agentic loop that uses Claude to perform multi-step tasks with tool use. What is the PRIMARY mechanism you should use to determine when the agent has completed its task and the loop should terminate?",
+      "options": [
+        "A. Check if the response contains phrases like 'task completed' or 'I'm done'",
+        "B. Evaluate the stop_reason field from the API response and terminate when it equals 'end_turn'",
+        "C. Count the number of iterations and terminate after a fixed number like 10",
+        "D. Parse the response text to see if it mentions completion or finality"
+      ],
+      "correct": "B",
+      "explanation": "The stop_reason field is the PRIMARY and most reliable mechanism for controlling agentic loops. When stop_reason is 'end_turn', it indicates the model has naturally completed its response and no further tool use is needed. Options A and D represent anti-patterns (natural language parsing), and option C makes iteration count primary rather than a safety limit.",
+      "task_statement": "1.1.4 - Implement Loop Termination Logic",
+      "difficulty": "medium"
+    },
+    {
+      "id": 2,
+      "question": "When Claude returns a response with stop_reason: 'tool_use', what is the correct sequence of actions?",
+      "options": [
+        "A. Terminate the loop immediately as the task is complete",
+        "B. Add the assistant message to history, execute requested tools, add tool results as a user message, then continue the loop",
+        "C. Execute the tools, return results to the user, and start a new conversation",
+        "D. Parse the response text to understand what tools to use, then execute them"
+      ],
+      "correct": "B",
+      "explanation": "When stop_reason is 'tool_use', the correct pattern is: (1) Add the assistant's message (containing tool_use blocks) to conversation history, (2) Execute all requested tools, (3) Format results as tool_result objects with the correct tool_use_id, (4) Add tool results as a user message, (5) Continue the loop. This maintains proper conversation structure and allows the model to process tool results.",
+      "task_statement": "1.1.3 - Orchestrate Tool Use Lifecycle",
+      "difficulty": "hard"
+    },
+    {
+      "id": 3,
+      "question": "What is the proper structure for a tool_result message that should be added to the conversation after executing a tool?",
+      "options": [
+        "A. {\"role\": \"user\", \"content\": \"The weather is 72 degrees\"}",
+        "B. {\"role\": \"tool\", \"content\": {\"temperature\": 72}}",
+        "C. {\"role\": \"user\", \"content\": [{\"type\": \"tool_result\", \"tool_use_id\": \"...\", \"content\": \"{\\\"temperature\\\": 72}\"}]}",
+        "D. {\"role\": \"assistant\", \"content\": \"Tool returned: 72 degrees\"}"
+      ],
+      "correct": "C",
+      "explanation": "Tool results must be formatted as user messages containing tool_result content blocks. Each tool_result must include: (1) type: 'tool_result', (2) tool_use_id matching the original tool_use block, (3) content as a JSON string. This structure allows Claude to properly correlate results with the original tool requests.",
+      "task_statement": "1.1.3 - Orchestrate Tool Use Lifecycle",
+      "difficulty": "hard"
+    },
+    {
+      "id": 4,
+      "question": "You are designing an agentic system where tasks might require anywhere from 1 to 50 API calls to complete. How should you implement loop termination?",
+      "options": [
+        "A. Use a fixed loop count of 50 iterations to cover the maximum case",
+        "B. Use a while loop that continues while stop_reason == 'tool_use', with a high iteration limit (e.g., 100) as a safety net",
+        "C. Check after each iteration if the model has output 'DONE' or similar completion marker",
+        "D. Use a for loop with range(50) and break early if you detect completion"
+      ],
+      "correct": "B",
+      "explanation": "The correct pattern is to make stop_reason evaluation the PRIMARY control mechanism (continue while stop_reason == 'tool_use'), with a high iteration limit serving only as a safety net to prevent infinite loops. This allows the agent to terminate naturally when the task is complete (stop_reason == 'end_turn') regardless of how many iterations it takes, while still protecting against runaway loops.",
+      "task_statement": "1.1.4 - Implement Loop Termination Logic",
+      "difficulty": "medium"
+    },
+    {
+      "id": 5,
+      "question": "Which of the following stop_reason values indicates that you should continue the agentic loop and make another API call?",
+      "options": [
+        "A. end_turn",
+        "B. tool_use",
+        "C. max_tokens",
+        "D. stop_sequence"
+      ],
+      "correct": "B",
+      "explanation": "The 'tool_use' stop_reason indicates the model wants to use one or more tools and expects to continue processing after receiving tool results. The loop should: execute tools, add results to conversation, then make another API call. Other stop_reasons typically indicate termination: 'end_turn' means natural completion, 'max_tokens' means truncation, 'stop_sequence' means a custom stop condition was met.",
+      "task_statement": "1.1.2 - Evaluate Stop Reasons",
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "question": "Your agentic loop encounters a response with stop_reason: 'max_tokens'. What does this indicate and how should you handle it?",
+      "options": [
+        "A. The task is complete, extract and return the response",
+        "B. The model needs to use tools, execute them and continue",
+        "C. The response was truncated due to hitting the token limit; you should handle this as an incomplete response and potentially implement continuation logic",
+        "D. The conversation has exceeded the context window; start a new conversation"
+      ],
+      "correct": "C",
+      "explanation": "stop_reason: 'max_tokens' indicates the response was truncated because it hit the max_tokens parameter limit. This is an incomplete response. Production handling might include: increasing max_tokens, implementing continuation logic to get the rest of the response, or gracefully handling the truncation. It does NOT indicate natural completion or tool use.",
+      "task_statement": "1.1.2 - Evaluate Stop Reasons",
+      "difficulty": "medium"
+    },
+    {
+      "id": 7,
+      "question": "In a single Claude API response, how many tool_use blocks can appear, and how should you handle them?",
+      "options": [
+        "A. Exactly one; execute it and add the result",
+        "B. Multiple; you must execute ALL of them and add ALL tool results before continuing",
+        "C. Multiple; execute only the first one and ignore the rest",
+        "D. Multiple; execute them sequentially, making a new API call after each one"
+      ],
+      "correct": "B",
+      "explanation": "A single Claude response can contain MULTIPLE tool_use blocks (parallel tool execution). You must: (1) Extract ALL tool_use blocks, (2) Execute ALL of them, (3) Collect ALL tool results, (4) Add ALL results in a single user message, (5) Then make the next API call. This enables the model to request multiple tools simultaneously for efficiency.",
+      "task_statement": "1.1.3 - Orchestrate Tool Use Lifecycle",
+      "difficulty": "hard"
+    },
+    {
+      "id": 8,
+      "question": "What is the correct role alternation pattern for messages in an agentic loop conversation?",
+      "options": [
+        "A. user → assistant → user → assistant (strict alternation)",
+        "B. user → assistant → tool → assistant → user",
+        "C. Any order is acceptable as long as content is present",
+        "D. user → system → assistant → user"
+      ],
+      "correct": "A",
+      "explanation": "Claude's Messages API requires STRICT role alternation: user and assistant roles must alternate. Tool results are formatted as user messages (not a separate 'tool' role). The pattern is: user → assistant (with tool_use) → user (with tool_results) → assistant. System prompts are set via a separate 'system' parameter, not as messages.",
+      "task_statement": "1.1.1 - Implement Message API Conversation Flow",
+      "difficulty": "medium"
+    },
+    {
+      "id": 9,
+      "question": "You are implementing error handling for your agentic loop. The API call fails due to a rate limit error. What is the best practice?",
+      "options": [
+        "A. Immediately terminate the loop and return an error to the user",
+        "B. Retry the API call once, then fail if it happens again",
+        "C. Implement exponential backoff retry logic (e.g., wait 1s, 2s, 4s) for a reasonable number of attempts before failing gracefully",
+        "D. Continue the loop without making the API call to avoid further rate limiting"
+      ],
+      "correct": "C",
+      "explanation": "Rate limit errors are transient and should be handled with exponential backoff retry logic. This means: wait an increasing amount of time between retries (e.g., 1s, 2s, 4s, 8s) and attempt a reasonable number of times (e.g., 3-5) before failing. This respects rate limits while providing resilience. Immediate failure wastes a potentially successful retry, and continuing without the API call breaks the loop logic.",
+      "task_statement": "4.1 - Error Handling & Resilience (Production Architecture)",
+      "difficulty": "medium"
+    },
+    {
+      "id": 10,
+      "question": "Which of the following represents an anti-pattern in agentic loop implementation that you should AVOID?",
+      "options": [
+        "A. Using stop_reason to determine loop continuation",
+        "B. Checking for natural language phrases like 'I am done' to terminate the loop",
+        "C. Maintaining explicit conversation state across iterations",
+        "D. Implementing a maximum iteration limit as a safety net"
+      ],
+      "correct": "B",
+      "explanation": "Parsing natural language for termination cues (like 'I am done') is a classic anti-pattern. It's unreliable because the model might use these phrases conversationally without intending to signal completion. The architectural approach is to use stop_reason for loop control. Options A, C, and D are all best practices.",
+      "task_statement": "1.1.4 - Implement Loop Termination Logic",
+      "difficulty": "easy"
+    }
+  ]
+}
