@@ -1,0 +1,234 @@
+{
+  "proposer": "claude",
+  "model": "claude-sonnet-5-5",
+  "best": {
+    "CONTACT_COST": 8.0,
+    "ANCHOR_SHIFT_COST": 0.05,
+    "DIAGONAL_COST": 1.0,
+    "ELBOW_COST": 0.5
+  },
+  "stopped": "all rounds done",
+  "spent_usd": 0.016,
+  "rejected": [],
+  "tests": [
+    {
+      "source": "current",
+      "weights": {
+        "CONTACT_COST": 12.0,
+        "ANCHOR_SHIFT_COST": 0.12,
+        "DIAGONAL_COST": 2.0,
+        "ELBOW_COST": 1.0
+      },
+      "placed": 290,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 528,
+      "mean_leader_mm": 12.64
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 25.0,
+        "ANCHOR_SHIFT_COST": 0.1,
+        "DIAGONAL_COST": 2.0,
+        "ELBOW_COST": 1.0
+      },
+      "placed": 292,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 538,
+      "mean_leader_mm": 13.52
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 8.0,
+        "ANCHOR_SHIFT_COST": 0.05,
+        "DIAGONAL_COST": 1.0,
+        "ELBOW_COST": 0.5
+      },
+      "placed": 298,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 528,
+      "mean_leader_mm": 12.68
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 15.0,
+        "ANCHOR_SHIFT_COST": 0.3,
+        "DIAGONAL_COST": 4.0,
+        "ELBOW_COST": 2.0
+      },
+      "placed": 294,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 486,
+      "mean_leader_mm": 13.37
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 40.0,
+        "ANCHOR_SHIFT_COST": 0.05,
+        "DIAGONAL_COST": 0.5,
+        "ELBOW_COST": 0.5
+      },
+      "placed": 291,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 450,
+      "mean_leader_mm": 13.8
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 5.0,
+        "ANCHOR_SHIFT_COST": 0.03,
+        "DIAGONAL_COST": 0.5,
+        "ELBOW_COST": 0.3
+      },
+      "placed": 288,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 534,
+      "mean_leader_mm": 12.58
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 8.0,
+        "ANCHOR_SHIFT_COST": 0.0,
+        "DIAGONAL_COST": 0.0,
+        "ELBOW_COST": 0.0
+      },
+      "placed": 294,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 522,
+      "mean_leader_mm": 13.07
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 3.0,
+        "ANCHOR_SHIFT_COST": 0.08,
+        "DIAGONAL_COST": 1.5,
+        "ELBOW_COST": 0.5
+      },
+      "placed": 294,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 591,
+      "mean_leader_mm": 12.09
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 10.0,
+        "ANCHOR_SHIFT_COST": 0.02,
+        "DIAGONAL_COST": 0.8,
+        "ELBOW_COST": 0.2
+      },
+      "placed": 288,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 496,
+      "mean_leader_mm": 11.96
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 6.0,
+        "ANCHOR_SHIFT_COST": 0.05,
+        "DIAGONAL_COST": 1.0,
+        "ELBOW_COST": 0.5
+      },
+      "placed": 295,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 575,
+      "mean_leader_mm": 12.7
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 8.0,
+        "ANCHOR_SHIFT_COST": 0.04,
+        "DIAGONAL_COST": 0.7,
+        "ELBOW_COST": 0.8
+      },
+      "placed": 295,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 520,
+      "mean_leader_mm": 12.11
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 10.0,
+        "ANCHOR_SHIFT_COST": 0.07,
+        "DIAGONAL_COST": 1.5,
+        "ELBOW_COST": 0.4
+      },
+      "placed": 291,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 503,
+      "mean_leader_mm": 13.4
+    },
+    {
+      "source": "claude",
+      "weights": {
+        "CONTACT_COST": 7.0,
+        "ANCHOR_SHIFT_COST": 0.15,
+        "DIAGONAL_COST": 1.0,
+        "ELBOW_COST": 1.0
+      },
+      "placed": 296,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 523,
+      "mean_leader_mm": 12.48
+    }
+  ],
+  "drawings": {
+    "02": {
+      "current": {
+        "placed": 498,
+        "eligible": 546,
+        "errors": 0,
+        "contacts": 1838,
+        "mean_leader_mm": 16.44
+      },
+      "proposed": {
+        "placed": 494,
+        "eligible": 546,
+        "errors": 0,
+        "contacts": 1893,
+        "mean_leader_mm": 14.42
+      },
+      "kept": "current"
+    },
+    "03": {
+      "current": {
+        "placed": 259,
+        "eligible": 259,
+        "errors": 0,
+        "contacts": 377,
+        "mean_leader_mm": 7.63
+      },
+      "proposed": {
+        "placed": 259,
+        "eligible": 259,
+        "errors": 0,
+        "contacts": 389,
+        "mean_leader_mm": 7.43
+      },
+      "kept": "current"
+    }
+  },
+  "runtime_seconds": 425.4
+}

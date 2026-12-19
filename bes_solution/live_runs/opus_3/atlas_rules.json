@@ -1,0 +1,226 @@
+[
+  {
+    "id": "P01",
+    "page": 3,
+    "kind": "preference",
+    "check": "locality",
+    "intent": "Place each tag next to its own distant target instead of routing all leaders to a shared remote margin."
+  },
+  {
+    "id": "P02",
+    "page": 4,
+    "kind": "preference",
+    "check": "alignment",
+    "intent": "Nearby anchors should form one ordered, aligned orthogonal tag group even if the elements differ in shape and the leaders get longer."
+  },
+  {
+    "id": "P03",
+    "page": 5,
+    "kind": "defect",
+    "check": "geometry_contacts",
+    "intent": "When an obstacle separates close anchors, split the group so no leader crosses the barrier or other leaders."
+  },
+  {
+    "id": "P04",
+    "page": 6,
+    "kind": "preference",
+    "check": "locality",
+    "intent": "Keep each tag local to its designated attachment point, even when element extents overlap, rather than sending it to a far corner."
+  },
+  {
+    "id": "P05",
+    "page": 7,
+    "kind": "preference",
+    "check": "locality",
+    "intent": "Annotate each repeated bundle in its own nearby band instead of a remote shared column."
+  },
+  {
+    "id": "P06",
+    "page": 8,
+    "kind": "defect",
+    "check": "geometry_contacts",
+    "intent": "If a solid obstacle blocks the leader path on one side, put the tags on the free side so leaders do not cross the obstacle."
+  },
+  {
+    "id": "P07",
+    "page": 9,
+    "kind": "defect",
+    "check": "geometry_contacts",
+    "intent": "Use staggered anchors and ordered staircase routing so leaders from stacked horizontal runs do not cross other runs."
+  },
+  {
+    "id": "P08",
+    "page": 10,
+    "kind": "defect",
+    "check": "fixed",
+    "intent": "New tags must not touch existing annotations or extend beyond the viewport; use the free side instead."
+  },
+  {
+    "id": "P09",
+    "page": 11,
+    "kind": "preference",
+    "check": "anchor",
+    "intent": "A movable anchor may slide along its own segment to shorten the leader, but it must stay on the target."
+  },
+  {
+    "id": "P10",
+    "page": 12,
+    "kind": "preference",
+    "check": "locality",
+    "intent": "Place tags in free space near their targets rather than in a distant margin."
+  },
+  {
+    "id": "P11",
+    "page": 13,
+    "kind": "preference",
+    "check": "alignment",
+    "intent": "Prefer an ordered orthogonal group of leaders over shorter parallel diagonal leaders for clarity."
+  },
+  {
+    "id": "P12",
+    "page": 14,
+    "kind": "defect",
+    "check": "leader_collision",
+    "intent": "Order tags to match the anchor order within a shared corridor so leaders do not cross."
+  },
+  {
+    "id": "P13",
+    "page": 15,
+    "kind": "preference",
+    "check": "locality",
+    "intent": "Annotate separated clusters locally and independently instead of forcing them into one global column."
+  },
+  {
+    "id": "P14",
+    "page": 16,
+    "kind": "defect",
+    "check": "leader_collision",
+    "intent": "Order the tags below parallel vertical runs in a consistent staircase so leaders do not cross."
+  },
+  {
+    "id": "P15",
+    "page": 17,
+    "kind": "preference",
+    "check": "locality",
+    "intent": "Split a long chain of anchors into compact local subgroups instead of one transitive group with long leaders."
+  },
+  {
+    "id": "P16",
+    "page": 18,
+    "kind": "defect",
+    "check": "body_geometry",
+    "intent": "A tag body must not sit on top of its own target geometry; offset it with a short leader to a clear area."
+  },
+  {
+    "id": "P17",
+    "page": 19,
+    "kind": "defect",
+    "check": "body_collision",
+    "intent": "Tag bodies must not overlap each other; give them enough vertical spacing."
+  },
+  {
+    "id": "P18",
+    "page": 20,
+    "kind": "defect",
+    "check": "viewport",
+    "intent": "Tag bodies must stay inside their own viewport, not just inside the sheet."
+  },
+  {
+    "id": "P19",
+    "page": 21,
+    "kind": "defect",
+    "check": "midpoint",
+    "intent": "Leaders must end at the midpoint of a permitted tag side, not at a corner or inside the body."
+  },
+  {
+    "id": "P20",
+    "page": 22,
+    "kind": "defect",
+    "check": "anchor",
+    "intent": "Each leader must start on its own target, not on a nearby point or a different object."
+  },
+  {
+    "id": "P21",
+    "page": 23,
+    "kind": "defect",
+    "check": "leader_body",
+    "intent": "A leader must not pass through another tag body; reroute it or use another side."
+  },
+  {
+    "id": "P22",
+    "page": 24,
+    "kind": "defect",
+    "check": "fill_hole",
+    "intent": "Treat an opening as free space and filled regions as solid; keep the tag inside the opening, not on the fill."
+  },
+  {
+    "id": "P23",
+    "page": 25,
+    "kind": "defect",
+    "check": "leader_collision",
+    "intent": "Leaders must not merge into or share collinear segments, even without a proper crossing."
+  },
+  {
+    "id": "P24",
+    "page": 26,
+    "kind": "preference",
+    "check": "landing",
+    "intent": "End an angled leader with a short horizontal landing into the tag side for readability."
+  },
+  {
+    "id": "P25",
+    "page": 27,
+    "kind": "preference",
+    "check": "bends",
+    "intent": "Avoid zigzag leaders; use straight or minimally bent leaders when no obstacle requires bends."
+  },
+  {
+    "id": "P26",
+    "page": 28,
+    "kind": "defect",
+    "check": "geometry_contacts",
+    "intent": "If a nearby narrow pocket fits the tag, place it there instead of routing the leader through adjacent geometry to distant space."
+  },
+  {
+    "id": "P27",
+    "page": 29,
+    "kind": "defect",
+    "check": "geometry_contacts",
+    "intent": "Leaders from interior parallel runs should exit via outside faces or ends rather than crossing neighbouring runs and tags."
+  },
+  {
+    "id": "P28",
+    "page": 30,
+    "kind": "defect",
+    "check": "geometry_contacts",
+    "intent": "Targets on opposite sides of an equipment block get independent tag columns on their own sides, so no leader crosses the block or another leader."
+  },
+  {
+    "id": "P29",
+    "page": 31,
+    "kind": "defect",
+    "check": "fixed",
+    "intent": "New leaders must not cross or touch existing annotations or their leaders."
+  },
+  {
+    "id": "P30",
+    "page": 32,
+    "kind": "defect",
+    "check": "body_geometry",
+    "intent": "Place tags outside a dense junction so bodies do not cover the model and leaders stay distinguishable."
+  },
+  {
+    "id": "P31",
+    "page": 33,
+    "kind": "defect",
+    "check": "viewport",
+    "intent": "The entire leader path, not just the tag, must stay inside the viewport."
+  },
+  {
+    "id": "P32",
+    "page": 34,
+    "kind": "defect",
+    "check": "coverage",
+    "intent": "Every eligible target must receive its own tag; omitting one is a defect."
+  }
+]

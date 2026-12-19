@@ -1,0 +1,43 @@
+{
+  "model": "claude-opus-5-5",
+  "atlas": {
+    "model": "claude-opus-5-5",
+    "seconds": 25.2,
+    "input_tokens": 64454,
+    "output_tokens": 2919,
+    "cost_usd": 0.3162,
+    "stop_reason": "end_turn",
+    "status": "ok",
+    "kind_correct": "32/32",
+    "check_correct": "28/32",
+    "differences": {
+      "kind": [],
+      "check": [
+        "P04",
+        "P09",
+        "P26",
+        "P30"
+      ]
+    }
+  },
+  "drawings": {
+    "02": {
+      "placed_before": 498,
+      "placed_after": 502,
+      "eligible": 546,
+      "hard_errors": 0,
+      "runtime_seconds": 154.59,
+      "stopped": "step limit",
+      "spent_usd": 0.5292
+    },
+    "03": {
+      "placed_before": 259,
+      "placed_after": 259,
+      "eligible": 259,
+      "hard_errors": 0,
+      "runtime_seconds": 0.83,
+      "stopped": "no tags are missing",
+      "spent_usd": 0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "eligible": 259,
+  "placed": 259,
+  "omitted": [],
+  "hard_errors": [],
+  "unrelated_geometry_contacts": 377,
+  "mean_leader_mm": 7.625375105141811,
+  "runtime_seconds": 0.87
+}

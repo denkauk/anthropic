@@ -1,0 +1,19 @@
+{
+  "eligible": 259,
+  "placed": 259,
+  "omitted": [],
+  "hard_errors": [],
+  "unrelated_geometry_contacts": 387,
+  "mean_leader_mm": 7.313857559623526,
+  "baseline": {
+    "eligible": 259,
+    "placed": 259,
+    "omitted": [],
+    "hard_errors": [],
+    "unrelated_geometry_contacts": 387,
+    "mean_leader_mm": 7.313857559623526
+  },
+  "mode": "baseline",
+  "repair_log": [],
+  "runtime_seconds": 21.68
+}

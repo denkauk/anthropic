@@ -1,0 +1,234 @@
+{
+  "proposer": "random",
+  "model": null,
+  "best": {
+    "CONTACT_COST": 10.98,
+    "ANCHOR_SHIFT_COST": 0.45,
+    "DIAGONAL_COST": 7.21,
+    "ELBOW_COST": 0.12
+  },
+  "stopped": "all rounds done",
+  "spent_usd": 0.0,
+  "rejected": [],
+  "tests": [
+    {
+      "source": "current",
+      "weights": {
+        "CONTACT_COST": 12.0,
+        "ANCHOR_SHIFT_COST": 0.12,
+        "DIAGONAL_COST": 2.0,
+        "ELBOW_COST": 1.0
+      },
+      "placed": 290,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 528,
+      "mean_leader_mm": 12.64
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 6.45,
+        "ANCHOR_SHIFT_COST": 0.41,
+        "DIAGONAL_COST": 6.11,
+        "ELBOW_COST": 1.02
+      },
+      "placed": 287,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 547,
+      "mean_leader_mm": 12.84
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 23.78,
+        "ANCHOR_SHIFT_COST": 0.22,
+        "DIAGONAL_COST": 5.21,
+        "ELBOW_COST": 3.15
+      },
+      "placed": 295,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 561,
+      "mean_leader_mm": 13.33
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 4.51,
+        "ANCHOR_SHIFT_COST": 0.01,
+        "DIAGONAL_COST": 6.69,
+        "ELBOW_COST": 1.73
+      },
+      "placed": 290,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 514,
+      "mean_leader_mm": 12.78
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 36.59,
+        "ANCHOR_SHIFT_COST": 0.0,
+        "DIAGONAL_COST": 3.56,
+        "ELBOW_COST": 2.89
+      },
+      "placed": 294,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 511,
+      "mean_leader_mm": 13.32
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 10.98,
+        "ANCHOR_SHIFT_COST": 0.45,
+        "DIAGONAL_COST": 7.21,
+        "ELBOW_COST": 0.12
+      },
+      "placed": 298,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 568,
+      "mean_leader_mm": 14.07
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 1.22,
+        "ANCHOR_SHIFT_COST": 0.26,
+        "DIAGONAL_COST": 7.51,
+        "ELBOW_COST": 1.52
+      },
+      "placed": 290,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 650,
+      "mean_leader_mm": 12.45
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 10.4,
+        "ANCHOR_SHIFT_COST": 0.2,
+        "DIAGONAL_COST": 0.23,
+        "ELBOW_COST": 0.89
+      },
+      "placed": 292,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 515,
+      "mean_leader_mm": 12.8
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 21.02,
+        "ANCHOR_SHIFT_COST": 0.24,
+        "DIAGONAL_COST": 1.86,
+        "ELBOW_COST": 0.92
+      },
+      "placed": 293,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 531,
+      "mean_leader_mm": 13.28
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 10.5,
+        "ANCHOR_SHIFT_COST": 0.22,
+        "DIAGONAL_COST": 2.32,
+        "ELBOW_COST": 0.09
+      },
+      "placed": 288,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 546,
+      "mean_leader_mm": 13.23
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 40.2,
+        "ANCHOR_SHIFT_COST": 0.27,
+        "DIAGONAL_COST": 5.14,
+        "ELBOW_COST": 0.74
+      },
+      "placed": 295,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 513,
+      "mean_leader_mm": 14.33
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 47.64,
+        "ANCHOR_SHIFT_COST": 0.41,
+        "DIAGONAL_COST": 0.97,
+        "ELBOW_COST": 1.33
+      },
+      "placed": 289,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 469,
+      "mean_leader_mm": 14.54
+    },
+    {
+      "source": "random",
+      "weights": {
+        "CONTACT_COST": 34.63,
+        "ANCHOR_SHIFT_COST": 0.34,
+        "DIAGONAL_COST": 7.49,
+        "ELBOW_COST": 1.69
+      },
+      "placed": 290,
+      "eligible": 325,
+      "errors": 0,
+      "contacts": 471,
+      "mean_leader_mm": 14.16
+    }
+  ],
+  "drawings": {
+    "02": {
+      "current": {
+        "placed": 498,
+        "eligible": 546,
+        "errors": 0,
+        "contacts": 1838,
+        "mean_leader_mm": 16.44
+      },
+      "proposed": {
+        "placed": 495,
+        "eligible": 546,
+        "errors": 0,
+        "contacts": 1984,
+        "mean_leader_mm": 16.15
+      },
+      "kept": "current"
+    },
+    "03": {
+      "current": {
+        "placed": 259,
+        "eligible": 259,
+        "errors": 0,
+        "contacts": 377,
+        "mean_leader_mm": 7.63
+      },
+      "proposed": {
+        "placed": 259,
+        "eligible": 259,
+        "errors": 0,
+        "contacts": 406,
+        "mean_leader_mm": 7.84
+      },
+      "kept": "current"
+    }
+  },
+  "runtime_seconds": 933.4
+}

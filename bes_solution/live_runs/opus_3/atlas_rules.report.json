@@ -1,0 +1,19 @@
+{
+  "model": "claude-opus-5-5",
+  "seconds": 24.5,
+  "input_tokens": 64454,
+  "output_tokens": 2893,
+  "cost_usd": 0.3157,
+  "stop_reason": "end_turn",
+  "status": "ok",
+  "kind_correct": "32/32",
+  "check_correct": "29/32",
+  "differences": {
+    "kind": [],
+    "check": [
+      "P04",
+      "P26",
+      "P30"
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "P01",
+    "page": 3,
+    "check": "locality",
+    "kind": "preference",
+    "intent": "A shared margin can create unnecessary leader length. Keep distant targets local."
+  },
+  {
+    "id": "P02",
+    "page": 4,
+    "check": "alignment",
+    "kind": "preference",
+    "intent": "Nearby attachment points can form an ordered annotation group even when the element shapes differ. Both layouts are geometrically valid here. The aligned option uses longer leaders but a more coherent local composition."
+  },
+  {
+    "id": "P03",
+    "page": 5,
+    "check": "geometry_contacts",
+    "kind": "defect",
+    "intent": "Split a local group when a barrier separates its targets."
+  },
+  {
+    "id": "P04",
+    "page": 6,
+    "check": "anchor",
+    "kind": "preference",
+    "intent": "Overlapping extents do not imply nearby fixed anchors. Preserve the designated attachment points."
+  },
+  {
+    "id": "P05",
+    "page": 7,
+    "check": "locality",
+    "kind": "preference",
+    "intent": "Keep each repeated bundle annotated in its own local band; avoid remote shared columns."
+  },
+  {
+    "id": "P06",
+    "page": 8,
+    "check": "geometry_contacts",
+    "kind": "defect",
+    "intent": "Select the unobstructed side when a nearby solid barrier blocks a leader."
+  },
+  {
+    "id": "P07",
+    "page": 9,
+    "check": "geometry_contacts",
+    "kind": "defect",
+    "intent": "Stagger anchor positions and order the landing rows to avoid crossing unrelated runs."
+  },
+  {
+    "id": "P08",
+    "page": 10,
+    "check": "fixed",
+    "kind": "defect",
+    "intent": "Existing annotations and viewport bounds constrain the new label; use the free side instead."
+  },
+  {
+    "id": "P09",
+    "page": 11,
+    "check": "anchor",
+    "kind": "preference",
+    "intent": "A movable anchor may be shifted within its exported segment to shorten a leader. Never move it off the target."
+  },
+  {
+    "id": "P10",
+    "page": 12,
+    "check": "locality",
+    "kind": "preference",
+    "intent": "Use nearby free paper space rather than an arbitrary remote margin."
+  },
+  {
+    "id": "P11",
+    "page": 13,
+    "check": "alignment",
+    "kind": "preference",
+    "intent": "An ordered orthogonal group may be clearer even if the total leader length increases. Both layouts are geometrically valid; the preference is stylistic, not a hard rule."
+  },
+  {
+    "id": "P12",
+    "page": 14,
+    "check": "leader_collision",
+    "kind": "defect",
+    "intent": "Preserve the order of targets in a common leader corridor; reversed rows introduce crossings."
+  },
+  {
+    "id": "P13",
+    "page": 15,
+    "check": "locality",
+    "kind": "preference",
+    "intent": "Separated target clusters should not be forced into one global annotation column."
+  },
+  {
+    "id": "P14",
+    "page": 16,
+    "check": "leader_collision",
+    "kind": "defect",
+    "intent": "Use consistent staircase routing below parallel vertical runs to avoid leader crossings."
+  },
+  {
+    "id": "P15",
+    "page": 17,
+    "check": "locality",
+    "kind": "preference",
+    "intent": "Pairwise proximity alone can merge a long chain. Compact local subgroups can reduce leader length."
+  },
+  {
+    "id": "P16",
+    "page": 18,
+    "check": "body_geometry",
+    "kind": "defect",
+    "intent": "A tag body must not cover the target geometry; a short leader can reach a clear zone."
+  },
+  {
+    "id": "P17",
+    "page": 19,
+    "check": "body_collision",
+    "kind": "defect",
+    "intent": "Do not sacrifice label readability by stacking overlapping tag bodies."
+  },
+  {
+    "id": "P18",
+    "page": 20,
+    "check": "viewport",
+    "kind": "defect",
+    "intent": "A label inside the sheet can still be outside its own viewport."
+  },
+  {
+    "id": "P19",
+    "page": 21,
+    "check": "midpoint",
+    "kind": "defect",
+    "intent": "The leader must connect to the center of a permitted tag side, not a corner or the body interior."
+  },
+  {
+    "id": "P20",
+    "page": 22,
+    "check": "anchor",
+    "kind": "defect",
+    "intent": "A nearby object is not a valid attachment point for a different target."
+  },
+  {
+    "id": "P21",
+    "page": 23,
+    "check": "leader_body",
+    "kind": "defect",
+    "intent": "Route the leader around the occupied annotation body or choose another side."
+  },
+  {
+    "id": "P22",
+    "page": 24,
+    "check": "fill_hole",
+    "kind": "defect",
+    "intent": "An opening is free space; the surrounding filled region is not."
+  },
+  {
+    "id": "P23",
+    "page": 25,
+    "check": "leader_collision",
+    "kind": "defect",
+    "intent": "Coincident leaders are ambiguous even when no proper crossing occurs."
+  },
+  {
+    "id": "P24",
+    "page": 26,
+    "check": "landing",
+    "kind": "preference",
+    "intent": "When a side attachment is used, a short horizontal landing can improve readability. A direct angled leader is legal when the task permits it."
+  },
+  {
+    "id": "P25",
+    "page": 27,
+    "check": "bends",
+    "kind": "preference",
+    "intent": "Extra bends without an obstacle add visual noise and length."
+  },
+  {
+    "id": "P26",
+    "page": 28,
+    "check": "locality",
+    "kind": "defect",
+    "intent": "A nearby narrow pocket may hold the complete label. Check its actual dimensions before sending the leader to a distant free area."
+  },
+  {
+    "id": "P27",
+    "page": 29,
+    "check": "geometry_contacts",
+    "kind": "defect",
+    "intent": "A leader from an interior run should avoid passing through adjacent parallel geometry when another exit is available."
+  },
+  {
+    "id": "P28",
+    "page": 30,
+    "check": "geometry_contacts",
+    "kind": "defect",
+    "intent": "A central equipment block separates the available annotation zones; use independent columns."
+  },
+  {
+    "id": "P29",
+    "page": 31,
+    "check": "fixed",
+    "kind": "defect",
+    "intent": "Existing annotations are fixed obstacles; their leaders must remain readable."
+  },
+  {
+    "id": "P30",
+    "page": 32,
+    "check": "geometry_contacts",
+    "kind": "defect",
+    "intent": "Keep a fitting label outside the junction, where its leader remains distinguishable from the connected geometry."
+  },
+  {
+    "id": "P31",
+    "page": 33,
+    "check": "viewport",
+    "kind": "defect",
+    "intent": "The whole leader path, not only its label, must remain inside the target viewport."
+  },
+  {
+    "id": "P32",
+    "page": 34,
+    "check": "coverage",
+    "kind": "defect",
+    "intent": "An omitted eligible element is not a valid substitute for a complete readable group."
+  }
+]

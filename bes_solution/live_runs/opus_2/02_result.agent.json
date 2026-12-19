@@ -1,0 +1,1317 @@
+{
+  "placed_before": 498,
+  "placed_after": 503,
+  "eligible": 546,
+  "hard_errors": 0,
+  "runtime_seconds": 157.69,
+  "model": "claude-opus-5-5",
+  "stopped": "finished: Placed 5 more tags (498\u2192503). Remaining zones are densely packed; all stack sides and manual positions were rejected for lack of free space.",
+  "spent_usd": 0.4041,
+  "steps": [
+    {
+      "step": 1,
+      "tool": "list_problems",
+      "input": {},
+      "ok": true,
+      "result": "{\"placed\": 498, \"zones\": [{\"missing\": 14, \"anchors\": {\"e_001731\": [161.0, 655.7], \"e_001733\": [162.2, 655.7], \"e_001735\": [159.8, 655.7], \"e_001737\": [163.3, 655.7], \"e_001739\": [164.5, 655.7], \"e_001746\": [169.2, 655.7], \"e_001782\": [161.0, 648.5], \"e_001787\": [162.2, 648.5], \"e_001797\": [163.3, 64",
+      "placed": 498,
+      "spent_usd": 0.007
+    },
+    {
+      "step": 2,
+      "tool": "view_region",
+      "input": {
+        "left": 145,
+        "bottom": 635,
+        "right": 185,
+        "top": 670
+      },
+      "ok": true,
+      "result": "picture",
+      "placed": 498,
+      "spent_usd": 0.015
+    },
+    {
+      "step": 3,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001735",
+          "e_001731",
+          "e_001733",
+          "e_001737",
+          "e_001739",
+          "e_001746"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.0302
+    },
+    {
+      "step": 3,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001782",
+          "e_001787",
+          "e_001797",
+          "e_001802",
+          "e_001825",
+          "e_001810",
+          "e_001815"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.0302
+    },
+    {
+      "step": 4,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001735",
+          "e_001731",
+          "e_001733",
+          "e_001737",
+          "e_001739"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.0365
+    },
+    {
+      "step": 4,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001810",
+          "e_001815",
+          "e_001825"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.0365
+    },
+    {
+      "step": 5,
+      "tool": "view_region",
+      "input": {
+        "left": 120,
+        "bottom": 620,
+        "right": 210,
+        "top": 690
+      },
+      "ok": true,
+      "result": "picture",
+      "placed": 498,
+      "spent_usd": 0.0417
+    },
+    {
+      "step": 6,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_001731",
+        "x": 138,
+        "y": 652.1
+      },
+      "ok": false,
+      "result": "blocked by neighbouring tags or their leaders",
+      "placed": 498,
+      "spent_usd": 0.0714
+    },
+    {
+      "step": 6,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_001735",
+        "x": 138,
+        "y": 664.8
+      },
+      "ok": false,
+      "result": "the tag would cover geometry, an annotation or leave the viewport",
+      "placed": 498,
+      "spent_usd": 0.0714
+    },
+    {
+      "step": 6,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_001746",
+        "x": 190,
+        "y": 657
+      },
+      "ok": false,
+      "result": "the tag would cover geometry, an annotation or leave the viewport",
+      "placed": 498,
+      "spent_usd": 0.0714
+    },
+    {
+      "step": 6,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_001782",
+        "x": 152,
+        "y": 639
+      },
+      "ok": false,
+      "result": "the tag would cover geometry, an annotation or leave the viewport",
+      "placed": 498,
+      "spent_usd": 0.0714
+    },
+    {
+      "step": 6,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_001815",
+        "x": 166,
+        "y": 639
+      },
+      "ok": false,
+      "result": "the tag would cover geometry, an annotation or leave the viewport",
+      "placed": 498,
+      "spent_usd": 0.0714
+    },
+    {
+      "step": 7,
+      "tool": "view_region",
+      "input": {
+        "left": 170,
+        "bottom": 635,
+        "right": 215,
+        "top": 680
+      },
+      "ok": true,
+      "result": "picture",
+      "placed": 498,
+      "spent_usd": 0.0857
+    },
+    {
+      "step": 8,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002862",
+          "e_002865",
+          "e_002870",
+          "e_002892",
+          "e_002913",
+          "e_002918",
+          "e_002890",
+          "e_002860"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "rejected: not better than now",
+      "placed": 498,
+      "spent_usd": 0.1141
+    },
+    {
+      "step": 9,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001913",
+          "e_001914",
+          "e_001915",
+          "e_001916",
+          "e_001920",
+          "e_001921"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.1242
+    },
+    {
+      "step": 9,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001913",
+          "e_001914",
+          "e_001915",
+          "e_001916",
+          "e_001920",
+          "e_001921"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.1242
+    },
+    {
+      "step": 10,
+      "tool": "view_region",
+      "input": {
+        "left": 60,
+        "bottom": 630,
+        "right": 110,
+        "top": 660
+      },
+      "ok": true,
+      "result": "picture",
+      "placed": 498,
+      "spent_usd": 0.1304
+    },
+    {
+      "step": 11,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_002946",
+        "x": 85,
+        "y": 638.6
+      },
+      "ok": false,
+      "result": "the tag would cover geometry, an annotation or leave the viewport",
+      "placed": 498,
+      "spent_usd": 0.1506
+    },
+    {
+      "step": 12,
+      "tool": "view_region",
+      "input": {
+        "left": 180,
+        "bottom": 695,
+        "right": 240,
+        "top": 730
+      },
+      "ok": true,
+      "result": "picture",
+      "placed": 498,
+      "spent_usd": 0.1588
+    },
+    {
+      "step": 13,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_000097",
+        "x": 215.5,
+        "y": 712.5
+      },
+      "ok": false,
+      "result": "the tag would cover geometry, an annotation or leave the viewport",
+      "placed": 498,
+      "spent_usd": 0.1874
+    },
+    {
+      "step": 13,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_000001",
+        "x": 203.5,
+        "y": 712.5
+      },
+      "ok": false,
+      "result": "the tag would cover geometry, an annotation or leave the viewport",
+      "placed": 498,
+      "spent_usd": 0.1874
+    },
+    {
+      "step": 14,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_000097",
+        "x": 216.3,
+        "y": 711.8
+      },
+      "ok": false,
+      "result": "the tag would cover geometry, an annotation or leave the viewport",
+      "placed": 498,
+      "spent_usd": 0.2013
+    },
+    {
+      "step": 15,
+      "tool": "move_tag",
+      "input": {
+        "target_id": "e_000097",
+        "x": 216.5,
+        "y": 710.8
+      },
+      "ok": false,
+      "result": "the tag would cover geometry, an annotation or leave the viewport",
+      "placed": 498,
+      "spent_usd": 0.2107
+    },
+    {
+      "step": 16,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000001",
+          "e_000097"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.2209
+    },
+    {
+      "step": 16,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000546",
+          "e_001254"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.2209
+    },
+    {
+      "step": 16,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001219"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.2209
+    },
+    {
+      "step": 17,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000001",
+          "e_000097"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.2347
+    },
+    {
+      "step": 17,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000546",
+          "e_001254"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 498,
+      "spent_usd": 0.2347
+    },
+    {
+      "step": 17,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001219"
+        ],
+        "side": "above"
+      },
+      "ok": true,
+      "result": "accepted: 499 tags placed, +1",
+      "placed": 499,
+      "spent_usd": 0.2347
+    },
+    {
+      "step": 17,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001293",
+          "e_001294"
+        ],
+        "side": "below"
+      },
+      "ok": true,
+      "result": "accepted: 500 tags placed, +1",
+      "placed": 500,
+      "spent_usd": 0.2347
+    },
+    {
+      "step": 17,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002175",
+          "e_002299"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2347
+    },
+    {
+      "step": 18,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001293",
+          "e_001294"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2538
+    },
+    {
+      "step": 18,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000348"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2538
+    },
+    {
+      "step": 18,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001273"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2538
+    },
+    {
+      "step": 18,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001292"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2538
+    },
+    {
+      "step": 18,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001303"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2538
+    },
+    {
+      "step": 18,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002011"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2538
+    },
+    {
+      "step": 18,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002205"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2538
+    },
+    {
+      "step": 18,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002831"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2538
+    },
+    {
+      "step": 19,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001293",
+          "e_001294"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2742
+    },
+    {
+      "step": 19,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000348"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2742
+    },
+    {
+      "step": 19,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001273"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2742
+    },
+    {
+      "step": 19,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001292"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2742
+    },
+    {
+      "step": 19,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001303"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2742
+    },
+    {
+      "step": 19,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002011"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2742
+    },
+    {
+      "step": 19,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002205"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2742
+    },
+    {
+      "step": 19,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002831"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 500,
+      "spent_usd": 0.2742
+    },
+    {
+      "step": 20,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001293",
+          "e_001294"
+        ],
+        "side": "right"
+      },
+      "ok": true,
+      "result": "accepted: 501 tags placed, +1",
+      "placed": 501,
+      "spent_usd": 0.2947
+    },
+    {
+      "step": 20,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000348"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.2947
+    },
+    {
+      "step": 20,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001273"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.2947
+    },
+    {
+      "step": 20,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001292"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.2947
+    },
+    {
+      "step": 20,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001303"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.2947
+    },
+    {
+      "step": 20,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002011"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.2947
+    },
+    {
+      "step": 20,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002205"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.2947
+    },
+    {
+      "step": 20,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002831"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.2947
+    },
+    {
+      "step": 21,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000348"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.3155
+    },
+    {
+      "step": 21,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001273"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.3155
+    },
+    {
+      "step": 21,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001292"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.3155
+    },
+    {
+      "step": 21,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001303"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 501,
+      "spent_usd": 0.3155
+    },
+    {
+      "step": 21,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002011"
+        ],
+        "side": "right"
+      },
+      "ok": true,
+      "result": "accepted: 502 tags placed, +1",
+      "placed": 502,
+      "spent_usd": 0.3155
+    },
+    {
+      "step": 21,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002205"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3155
+    },
+    {
+      "step": 21,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002831"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3155
+    },
+    {
+      "step": 21,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000001",
+          "e_000097"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3155
+    },
+    {
+      "step": 22,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000001",
+          "e_000097"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3388
+    },
+    {
+      "step": 22,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000546",
+          "e_001254"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3388
+    },
+    {
+      "step": 22,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_000546",
+          "e_001254"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3388
+    },
+    {
+      "step": 22,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002175",
+          "e_002299"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3388
+    },
+    {
+      "step": 22,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002292"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3388
+    },
+    {
+      "step": 22,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002292"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3388
+    },
+    {
+      "step": 22,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001913",
+          "e_001914",
+          "e_001915",
+          "e_001916",
+          "e_001920",
+          "e_001921"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3388
+    },
+    {
+      "step": 22,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002161"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3388
+    },
+    {
+      "step": 23,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002175"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3614
+    },
+    {
+      "step": 23,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002299"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3614
+    },
+    {
+      "step": 23,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002292"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3614
+    },
+    {
+      "step": 23,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002161"
+        ],
+        "side": "below"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3614
+    },
+    {
+      "step": 23,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002854"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3614
+    },
+    {
+      "step": 23,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001913",
+          "e_001914",
+          "e_001915",
+          "e_001916",
+          "e_001920",
+          "e_001921"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3614
+    },
+    {
+      "step": 23,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002862",
+          "e_002892"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3614
+    },
+    {
+      "step": 23,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002865",
+          "e_002913",
+          "e_002918",
+          "e_002870"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3614
+    },
+    {
+      "step": 24,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001921"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3807
+    },
+    {
+      "step": 24,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001914"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3807
+    },
+    {
+      "step": 24,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001746"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3807
+    },
+    {
+      "step": 24,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001735"
+        ],
+        "side": "left"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 502,
+      "spent_usd": 0.3807
+    },
+    {
+      "step": 24,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002862"
+        ],
+        "side": "right"
+      },
+      "ok": true,
+      "result": "accepted: 503 tags placed, +1",
+      "placed": 503,
+      "spent_usd": 0.3807
+    },
+    {
+      "step": 24,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002844",
+          "e_002847"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 503,
+      "spent_usd": 0.3807
+    },
+    {
+      "step": 25,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002892"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 503,
+      "spent_usd": 0.3951
+    },
+    {
+      "step": 25,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002870"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 503,
+      "spent_usd": 0.3951
+    },
+    {
+      "step": 25,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_001739"
+        ],
+        "side": "above"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 503,
+      "spent_usd": 0.3951
+    },
+    {
+      "step": 25,
+      "tool": "stack_tags",
+      "input": {
+        "target_ids": [
+          "e_002875"
+        ],
+        "side": "right"
+      },
+      "ok": false,
+      "result": "no free column on this side",
+      "placed": 503,
+      "spent_usd": 0.3951
+    },
+    {
+      "step": 26,
+      "tool": "finish",
+      "input": {
+        "reason": "Placed 5 more tags (498\u2192503). Remaining zones are densely packed; all stack sides and manual positions were rejected for lack of free space."
+      },
+      "ok": true,
+      "result": "done",
+      "placed": 503,
+      "spent_usd": 0.4041
+    }
+  ]
+}

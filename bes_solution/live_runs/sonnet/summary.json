@@ -1,0 +1,43 @@
+{
+  "model": "claude-sonnet-5-5",
+  "atlas": {
+    "model": "claude-sonnet-5-5",
+    "seconds": 13.6,
+    "input_tokens": 64454,
+    "output_tokens": 1990,
+    "cost_usd": 0.1488,
+    "stop_reason": "end_turn",
+    "status": "ok",
+    "kind_correct": "32/32",
+    "check_correct": "28/32",
+    "differences": {
+      "kind": [],
+      "check": [
+        "P04",
+        "P09",
+        "P27",
+        "P28"
+      ]
+    }
+  },
+  "drawings": {
+    "02": {
+      "placed_before": 498,
+      "placed_after": 503,
+      "eligible": 546,
+      "hard_errors": 0,
+      "runtime_seconds": 107.08,
+      "stopped": "finished: Placed 5 of the 35 missing tags (503 now placed). The remaining zones are too dense for any free tag slot, and stack_tags and move_tag both rejected them.",
+      "spent_usd": 0.2459
+    },
+    "03": {
+      "placed_before": 259,
+      "placed_after": 259,
+      "eligible": 259,
+      "hard_errors": 0,
+      "runtime_seconds": 0.82,
+      "stopped": "no tags are missing",
+      "spent_usd": 0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "placed_before": 259,
+  "placed_after": 259,
+  "eligible": 259,
+  "hard_errors": 0,
+  "runtime_seconds": 0.82,
+  "model": "claude-sonnet-5-5",
+  "stopped": "no tags are missing",
+  "spent_usd": 0,
+  "steps": []
+}

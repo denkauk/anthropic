@@ -1,0 +1,20 @@
+{
+  "model": "claude-sonnet-5-5",
+  "seconds": 13.6,
+  "input_tokens": 64454,
+  "output_tokens": 1990,
+  "cost_usd": 0.1488,
+  "stop_reason": "end_turn",
+  "status": "ok",
+  "kind_correct": "32/32",
+  "check_correct": "28/32",
+  "differences": {
+    "kind": [],
+    "check": [
+      "P04",
+      "P09",
+      "P27",
+      "P28"
+    ]
+  }
+}
